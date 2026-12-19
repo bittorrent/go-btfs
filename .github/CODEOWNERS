@@ -1,0 +1,8 @@
+# Require maintainer review for repository automation and release-critical files.
+* @brijazg
+/.github/ @brijazg
+/Dockerfile @brijazg
+/Dockerfile.unit_testing @brijazg
+/go.mod @brijazg
+/go.sum @brijazg
+/SECURITY.md @brijazg
