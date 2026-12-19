@@ -1,6 +1,6 @@
 # BTFS — BitTorrent File System
 
-![BTFS decentralized file storage network](assets/btfs-4.1.1-banner.webp)
+![BTFS decentralized file storage network](assets/btfs-4.1.1-banner.svg)
 
 BTFS is a peer-to-peer file storage and sharing system built on the BitTorrent ecosystem. It uses distributed networking and content addressing to let nodes store and retrieve data across the network.
 
