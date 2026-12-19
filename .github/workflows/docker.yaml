@@ -5,6 +5,9 @@ on:
     branches:
       - master
       - release
+  pull_request:
+    branches:
+      - master
   release:
     types: [published]
 
@@ -13,7 +16,7 @@ permissions:
   packages: write
 
 jobs:
-  build-push:
+  build:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -24,15 +27,16 @@ jobs:
         uses: docker/setup-buildx-action@v3
 
       - name: Log in to GitHub Container Registry
+        if: github.event_name != 'pull_request'
         uses: docker/login-action@v3
         with:
           registry: ghcr.io
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Build and push
+      - name: Build (and publish on trusted events)
         uses: docker/build-push-action@v6
         with:
           context: .
-          push: true
+          push: ${{ github.event_name != 'pull_request' }}
           tags: ghcr.io/${{ github.repository }}:${{ github.ref_name }}
