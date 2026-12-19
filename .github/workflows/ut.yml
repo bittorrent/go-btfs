@@ -2,20 +2,32 @@ name: ut
 
 on:
   push:
+    branches:
+      - master
+      - "maintenance/**"
+      - "release-*"
   pull_request:
-    branches: 
-      - 'master'
-      - 'release-*'
+    branches:
+      - master
+      - "release-*"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: btfs-unit-tests-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   build-run:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - name: Checkout
-        uses: actions/checkout@v2
+        uses: actions/checkout@v4
 
-      - name: Build UT docker image
-        run: docker build -f Dockerfile.unit_testing -t "btfs:make_unit" .
-        
-      - name: Run UT
-        run: docker container run -v ${{ github.workspace }}:/btfs_data --privileged --stop-timeout=300 -i btfs:make_unit
+      - name: Build unit-test image
+        run: docker build --pull -f Dockerfile.unit_testing -t btfs:make_unit .
+
+      - name: Run unit tests
+        run: docker container run --rm -v "${{ github.workspace }}:/btfs_data" --privileged --stop-timeout=300 -i btfs:make_unit
