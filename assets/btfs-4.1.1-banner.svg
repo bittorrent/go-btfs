@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">BTFS — Decentralized File Storage</title>
+<desc id="desc">A glowing network globe connected to distributed storage nodes, with BTFS branding.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#061329"/><stop offset="1" stop-color="#160d35"/></linearGradient>
+  <linearGradient id="cyan" x2="1" y2="1"><stop stop-color="#39f4ff"/><stop offset="1" stop-color="#0878ef"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#167cf5" stop-opacity=".45"/><stop offset="1" stop-color="#061329" stop-opacity="0"/></radialGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="26"/></filter>
+</defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<circle cx="800" cy="370" r="430" fill="url(#glow)"/>
+<g fill="none" stroke="#1b9dff" stroke-opacity=".65" stroke-width="3">
+ <path d="M170 220 Q800 -80 1430 220"/><path d="M120 650 Q800 1020 1480 650"/>
+ <path d="M220 430 Q800 80 1380 430"/><path d="M260 180 Q800 790 1340 180"/>
+ <ellipse cx="800" cy="350" rx="480" ry="260"/><ellipse cx="800" cy="350" rx="260" ry="260"/>
+</g>
+<circle cx="800" cy="350" r="245" fill="#0878ef" opacity=".08" stroke="#35dfff" stroke-width="4"/>
+<g fill="#4deaff">
+ <circle cx="800" cy="105" r="7"/><circle cx="1040" cy="350" r="7"/><circle cx="800" cy="595" r="7"/><circle cx="560" cy="350" r="7"/>
+ <circle cx="970" cy="180" r="6"/><circle cx="630" cy="520" r="6"/><circle cx="640" cy="180" r="6"/><circle cx="960" cy="520" r="6"/>
+</g>
+<g fill="#0b2142" stroke="url(#cyan)" stroke-width="5">
+ <rect x="100" y="350" width="130" height="112" rx="16"/><rect x="1370" y="350" width="130" height="112" rx="16"/>
+ <rect x="320" y="690" width="130" height="112" rx="16"/><rect x="1150" y="690" width="130" height="112" rx="16"/>
+ <rect x="735" y="40" width="130" height="112" rx="16"/>
+</g>
+<g stroke="#48eaff" stroke-width="8" stroke-linecap="round">
+ <path d="M130 385h70M130 415h70M1400 385h70M1400 415h70M350 725h70M350 755h70M1180 725h70M1180 755h70M765 75h70M765 105h70"/>
+</g>
+<g transform="translate(480 600)">
+ <path d="M0 0l90-52 90 52-90 52z" fill="#39efff"/>
+ <path d="M0 0v104l90 52V52z" fill="#0878ef"/>
+ <path d="M180 0v104l-90 52V52z" fill="#1260c9"/>
+ <path d="M90-156l90 52-90 52-90-52z" fill="#48f5ff"/>
+ <path d="M0-104v104l90 52v-104z" fill="#0878ef"/>
+ <path d="M180-104V0L90 52v-104z" fill="#1260c9"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="start">
+ <text x="760" y="690" fill="#ffffff" font-size="142" font-weight="800" letter-spacing="8">BTFS</text>
+ <text x="770" y="760" fill="#b9d9ff" font-size="42" letter-spacing="5">DECENTRALIZED FILE STORAGE</text>
+ <text x="770" y="815" fill="#5edfff" font-size="24" letter-spacing="8">PEER-TO-PEER • CONTENT-ADDRESSED • DISTRIBUTED</text>
+</g>
+</svg>
